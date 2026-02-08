@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:pixabay.com)",
+      "Bash(curl:*)",
+      "Bash(\"/mnt/d/Program Files/Microsoft Visual Studio/18/Community/MSBuild/Current/Bin/MSBuild.exe\" \"D:\\\\src\\\\ClaudeCodeTestApp\\\\ClaudeCodeTestApp.sln\" /p:Configuration=Debug \"/p:Platform=Any CPU\" /t:Build /v:minimal)",
+      "Bash(powershell.exe:*)"
+    ]
+  }
+}
